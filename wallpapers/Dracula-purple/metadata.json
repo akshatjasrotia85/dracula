@@ -1,0 +1,8 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "Dracula-purple",
+        "Name": "Dracula-purple"
+    },
+    "X-KDE-PlasmaImageWallpaper-AccentColor": ""
+}

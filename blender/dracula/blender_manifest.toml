@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "dracula"
+name = "dracula"
+version = "1.0.3"
+tagline = "A variation of Dracula dark theme"
+maintainer = "Oleksii Sereda <oleksiyartist@gmail.com>"
+type = "theme"
+tags = ["Dark", "Colorful"]
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-2.0-or-later"]
